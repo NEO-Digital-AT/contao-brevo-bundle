@@ -3,7 +3,7 @@ title: Permissions
 summary: Which Contao permissions a user group needs for the sign-up module, for placing it, for the form field in the form generator and for the Brevo API key.
 audience: operations
 language: en
-updated: 2026-11-12
+updated: 2026-11-27
 ---
 
 # Permissions
@@ -45,7 +45,7 @@ of the groups, or both, depending on **Permission inheritance**.
 
 | Table | Fields of the extension |
 | --- | --- |
-| `tl_module` | Intro `[brevo_intro]`, Contact list(s) `[brevo_lists]`, Mode `[brevo_mode]`, Choice type `[brevo_choice_type]`, Display names (optional) `[brevo_list_labels]`, DOI template `[brevo_doi_template]`, Confirmation page `[brevo_redirect]`, E-mail field label `[brevo_email_label]`, Button text `[brevo_button]`, Consent text `[brevo_consent]`, Success message `[brevo_success]`, Label of the list choice `[brevo_lists_label]`, Message: invalid e-mail address `[brevo_error_invalid]`, Message: no list chosen `[brevo_error_choose]`, Message: too many attempts `[brevo_error_limit]`, Message: other error `[brevo_error_generic]` |
+| `tl_module` | Intro `[brevo_intro]`, Contact list(s) `[brevo_lists]`, Mode `[brevo_mode]`, Choice type `[brevo_choice_type]`, Display names (optional) `[brevo_list_labels]`, DOI template `[brevo_doi_template]`, Confirmation page `[brevo_redirect]`, E-mail field label `[brevo_email_label]`, Button text `[brevo_button]`, Consent text `[brevo_consent]`, Success message `[brevo_success]`, Label of the list choice `[brevo_lists_label]`, Message: invalid e-mail address `[brevo_error_invalid]`, Message: no list chosen `[brevo_error_choose]`, Message: too many attempts `[brevo_error_limit]`, Message: other error `[brevo_error_generic]`, Additional fields `[brevo_fields]`, Required fields `[brevo_fields_required]`, Brevo attribute for the first name `[brevo_attr_firstname]`, Brevo attribute for the last name `[brevo_attr_lastname]`, Sign-ups per hour `[brevo_limit_hour]`, Sign-ups per day `[brevo_limit_day]`, Label: first name `[brevo_label_firstname]`, Label: last name `[brevo_label_lastname]`, Label: mobile number `[brevo_label_sms]`, Label: landline `[brevo_label_landline]`, Label: job title `[brevo_label_job_title]`, Message: required field empty `[brevo_error_fields]`, Message: phone number not international `[brevo_error_phone]`, Message: address already signed up `[brevo_error_repeat]`, Message: security check failed `[brevo_error_verify]`, and the two notes Licence `[brevo_licence_note]` and the note on the spam protection `[brevo_spam_note]` (Contao lists them too; they are notes, not settings) |
 | `tl_form_field` | Checkbox text `[brevo_optin_label]`, Brevo list(s) `[brevo_lists]`, Double opt-in template `[brevo_doi_template]`, Confirmation page `[brevo_redirect]`, E-mail field `[brevo_email_field]`, First name field (optional) `[brevo_firstname_field]`, Last name field (optional) `[brevo_lastname_field]` |
 | `tl_neo_access` | Brevo API key `[brevo_api_key]` |
 
